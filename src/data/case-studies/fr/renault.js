@@ -24,7 +24,7 @@ export const renault = {
     ],
     stats: [
       { v: '7', k: "processus qualité réunis sous un même site chapeau, de la stratégie à l'après-vente." },
-      { v: '~10', u: 'k', k: 'personnes concernées : usines, ingénierie, sales et concessions.' },
+      { v: '~10', u: 'k', k: 'personnes concernées : usines, ingénierie, commerciaux et concessions.' },
       { v: '2', u: 'ans', k: 'de bout en bout : recherche, architecture de l’information, wireframes, lancement.' },
     ],
   },
@@ -46,7 +46,7 @@ export const renault = {
     idx: 'Étape 01',
     lede: "Trente interviews, *de l'usine à la concession*.",
     body: [
-      "J'ai interviewé **~30 personnes** sur toute la chaîne qualité (opérateurs en usine, ingénierie, sales, concessions, SAV), le tout à distance. La douleur était partout la même : **personne ne cherchait au même endroit**, et le réflexe restait un mail à quelqu'un qui saurait peut-être.",
+      "J'ai interviewé **~30 personnes** sur toute la chaîne qualité (opérateurs en usine, ingénierie, commerciaux, concessions, SAV), le tout à distance. La douleur était partout la même : **personne ne cherchait au même endroit**, et le réflexe restait un mail à quelqu'un qui saurait peut-être.",
       "J'ai ensuite animé **7 ateliers, un par pôle**, avec les dirigeants de chaque processus. Format : **card sorting**, pour prioriser le contenu et bâtir une architecture d'information qui colle à la façon dont les gens pensent la qualité, pas à l'organigramme.",
     ],
     insight: "Les sept processus sont des *verbes*, pas des départements : la nomenclature interne décrit des activités. Le site devait s'organiser autour de ce que les gens **font** (définir, concevoir, vendre, accompagner), parce que c'est comme ça qu'ils cherchent.",
@@ -57,14 +57,15 @@ export const renault = {
     idx: 'Étape 02',
     lede: 'Du card sorting à *un point d’entrée* par processus.',
     body: [
-      "À partir des ateliers, j'ai tracé les **user journeys** et dessiné les **wireframes** du site : une home construite sur les sept processus, et pour chacun une page réunissant documents, sous-rubriques et contacts clés.",
-      "Le concept a été présenté et itéré lors de **3 grandes réunions** devant ~200 personnes (deux la première année, une au début de la seconde pour le lancement), chacune suivie d'un **questionnaire** pour récolter réactions et objections.",
+      "À partir des ateliers, j'ai tracé les **user journeys** et conçu les **wireframes** du site : une home construite sur les sept processus, et pour chacun une page réunissant documents, sous-rubriques et contacts clés.",
       "La navigation est volontairement réduite à **deux entrées**, l'accueil et l'annuaire des contacts. Les documents et les archives vivent dans la page de chaque processus plutôt que dans une rubrique transversale, pour éviter deux chemins concurrents vers un même fichier.",
+      "J'ai ensuite mené des **tests** en deux temps. Avec mon manager et la direction, j'ai vérifié l'ordre et la hiérarchie de l'information. Avec les représentants et responsables de chaque secteur qualité, j'ai testé l'ergonomie des pages, afin de m'assurer que chacun retrouvait son contenu sans aide.",
+      "Le concept a été présenté et itéré lors de **3 grandes réunions** devant ~200 personnes (deux la première année, une au début de la seconde pour le lancement), chacune suivie d'un **questionnaire** pour récolter réactions et objections.",
     ],
     features: [
       { id: 'F-01', name: 'Home des 7 processus', desc: 'La mosaïque de tuiles : chaque processus à un clic.' },
       { id: 'F-02', name: 'Pages processus', desc: 'Documents, sous-rubriques et responsables pour chacun des sept.' },
-      { id: 'F-03', name: 'Moteur de recherche', desc: 'Une seule recherche sur documents, datas et archives.' },
+      { id: 'F-03', name: 'Moteur de recherche', desc: 'Une seule recherche sur documents, données et archives.' },
       { id: 'F-04', name: 'Annuaire des contacts clés', desc: "La bonne personne d'un autre service, sans demander autour de soi." },
       { id: 'F-05', name: 'Actus & nouveautés', desc: 'Ce qui change côté qualité, poussé plutôt que transféré.' },
       { id: 'F-06', name: 'Archives', desc: "L'historique qui reste trouvable au lieu de dormir dans des boîtes mail." },

@@ -72,9 +72,10 @@ export const renault = {
     idx: 'Step 02',
     lede: 'From card sorting to *one entry point* per process.',
     body: [
-      'From the workshops I mapped **user journeys** and drew the **wireframes** of the site: a home built on the seven processes, and for each one a page holding its documents, sub-sections and key contacts.',
-      'The concept was pitched and iterated in **3 large presentations** in front of ~200 people, two the first year, one at the start of the second for the launch, each followed by a **questionnaire** to collect reactions and objections.',
+      'From the workshops I mapped **user journeys** and designed the **wireframes** of the site: a home built on the seven processes, and for each one a page holding its documents, sub-sections and key contacts.',
       'The navigation is deliberately down to **two entries**, the home and the contact directory. Documents and archives live inside each process page rather than in a cross-cutting section, so the same file never has two competing paths to it.',
+      'I then ran **tests** in two rounds. With my manager and senior management, I checked the order and hierarchy of the information. With the representatives and leads of each quality sector, I tested the usability of the pages, to make sure everyone could find their content unaided.',
+      'The concept was pitched and iterated in **3 large presentations** in front of ~200 people, two the first year, one at the start of the second for the launch, each followed by a **questionnaire** to collect reactions and objections.',
     ],
     features: [
       { id: 'F-01', name: '7-process home', desc: 'The mosaic of tiles: every process one click away.' },
