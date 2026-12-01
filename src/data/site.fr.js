@@ -54,4 +54,9 @@ export const projects = [
     tldr: 'Repenser l’app de campus de l’Université Paris-Saclay, presque inutilisée, pour en faire un outil du quotidien.',
     cover: '/assets/ps/cover.jpg',
   },
+  {
+    idx: '07', name: 'La Vraie Charentaise', year: '2022', cat: 'Branding · E-commerce', slug: 'charentaise',
+    tldr: 'L’humble charentaise made-in-France réinventée en icône de la slow life : rebranding complet et concept e-commerce avec quiz de matchmaking et personnalisation sur-mesure.',
+    cover: '/assets/lvc/cover.png',
+  },
 ]

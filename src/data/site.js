@@ -47,7 +47,7 @@ export const tools = [
   'Cursor',
 ]
 
-// Projets (6). 'cover' optionnel : mets '/assets/nexus.jpg' pour une vraie image.
+// Projets (7). 'cover' optionnel : mets '/assets/nexus.jpg' pour une vraie image.
 // 'slug' relie la carte à une étude de cas (voir `case-studies/`) : si une
 // entrée existe pour ce slug, la carte devient cliquable vers /work/<slug>/.
 // 'href' (sans slug) : carte qui pointe vers un site externe, ouvert dans un
@@ -83,5 +83,10 @@ export const projects = [
     idx: '06', name: 'Paris-Saclay', year: '2020', cat: 'UX/UI · Mobile App · Concept', slug: 'paris-saclay',
     tldr: "Rethinking Université Paris-Saclay's campus app, almost unused, to make it an everyday tool.",
     cover: '/assets/ps/cover.jpg',
+  },
+  {
+    idx: '07', name: 'La Vraie Charentaise', year: '2022', cat: 'Branding · E-commerce', slug: 'charentaise',
+    tldr: 'Reframed the humble made-in-France slipper as an icon of slow life, a full rebrand and e-commerce concept with a matchmaking quiz and made-to-order personalization.',
+    cover: '/assets/lvc/cover.png',
   },
 ]
