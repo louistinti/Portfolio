@@ -49,10 +49,11 @@ export const garanties = {
   research: {
     eyebrow: 'Research',
     idx: 'Step 01',
-    lede: 'Inheriting the research, then *seeing it for myself* on the floor.',
+    lede: 'Around thirty interviews, then *the field* to settle it.',
     body: [
-      'I joined after my lead had run the first interviews. My first job: **make that research my own**, surface the real irritants and **prioritize** them across three populations that shared neither expectations nor constraints.',
-      'To pressure-test my hypotheses I spent a day **shadowing and testing** with the Customer Service team at HQ. Watching users in real conditions is still the surest way to confirm, or kill, a design assumption, before we ran a **pilot** with a handful of agencies.',
+      "I ran **around thirty interviews** with agencies, Customer Service and the project's stakeholders. The goal was to surface the real irritants and **prioritize** them across populations that shared neither expectations nor constraints.",
+      "I then ran **a workshop with each stakeholder**, to weigh each entity's needs against the others and build common ground with the three Business Owners. After the workshops, I presented the **prototypes**, then refined them over several iterations.",
+      'To pressure-test my hypotheses in real conditions, I also spent a day **observing** the Customer Service team at HQ, before we ran a **pilot** with a handful of agencies. Watching users at work is still the fastest way to confirm, or rule out, a design assumption.',
     ],
     personas: [
       { name: 'Agencies', id: 'U-01', shot: 'persona-1', goal: 'Initiate warranty and ENG requests, and track their status.', pain: 'Informal exchanges and implicit criteria, with almost no visibility on where a request stands.' },

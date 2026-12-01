@@ -38,10 +38,11 @@ export const garanties = {
   research: {
     eyebrow: 'Recherche',
     idx: 'Étape 01',
-    lede: "Hériter de la recherche, puis *aller le voir de mes yeux* sur le terrain.",
+    lede: "Une trentaine d'interviews, puis *le terrain* pour trancher.",
     body: [
-      "Je suis arrivé après les premières interviews menées par ma lead. Ma première mission : **m'approprier ces retours**, identifier les vrais irritants et les **hiérarchiser** entre trois populations qui ne partageaient ni les attentes ni les contraintes.",
-      "Pour éprouver mes hypothèses, j'ai passé une journée de **shadowing et de tests** avec le Service Client au siège (observer les utilisateurs en conditions réelles reste le meilleur moyen de confirmer, ou d'enterrer, une hypothèse de conception) avant de lancer un **pilote** avec quelques agences.",
+      "J'ai mené **une trentaine d'interviews** auprès des agences, du Service Client et des parties prenantes du projet. Il fallait identifier les vrais irritants et les **hiérarchiser** entre des populations qui ne partageaient ni les mêmes attentes ni les mêmes contraintes.",
+      "J'ai ensuite animé **un workshop avec chaque partie prenante**, afin de confronter les besoins de chaque entité et de construire un socle commun avec les trois Business Owners. À l'issue des workshops, j'ai présenté les **prototypes**, puis je les ai fait évoluer en plusieurs itérations.",
+      "Pour éprouver mes hypothèses en conditions réelles, j'ai aussi passé une journée d'**observation** avec le Service Client au siège, avant de lancer un **pilote** avec quelques agences. Observer les utilisateurs dans leur travail reste le moyen le plus rapide de confirmer, ou d'écarter, une hypothèse de conception.",
     ],
     personas: [
       { name: 'Agences', id: 'U-01', shot: 'persona-1', goal: 'Initier les demandes de garantie et d’ENG, et suivre leur statut.', pain: 'Échanges informels et critères implicites, avec presque aucune visibilité sur l’avancement d’une demande.' },
@@ -52,7 +53,7 @@ export const garanties = {
   },
 
   ideation: {
-    eyebrow: 'Design & delivery',
+    eyebrow: 'Conception et déploiement',
     idx: 'Étape 02',
     lede: "D'habitudes éparses à un *système commun et progressif*.",
     body: [
@@ -66,7 +67,7 @@ export const garanties = {
       { id: 'F-03', name: 'Espace Service Client', desc: 'Revue structurée des critères, historique complet et journal d’audit.' },
       { id: 'F-04', name: 'Tableaux de bord par profil', desc: 'Des vues dédiées agences, Service Client et Direction, avec recherche étendue et filtres.' },
       { id: 'F-05', name: "Gestion d'enveloppes", desc: 'Allocation, suivi et réaffectation par périmètre et agence, avec seuils, alertes et exports pour la Direction.' },
-      { id: 'F-06', name: 'Spécifications actionnables', desc: 'Règles métiers, cas limites et transitions d’états rédigés pour accélérer le delivery.' },
+      { id: 'F-06', name: 'Spécifications actionnables', desc: "Règles métier, cas particuliers et transitions d'états rédigés pour accélérer le développement." },
     ],
   },
 
